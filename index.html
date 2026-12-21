@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>목장 기도노트</title>
-<meta name="claude:search" content="가정교회 목장 식구들의 주간 기도제목을 모아 두는 모바일 기도노트입니다. 카톡에 올린 '이름: 기도제목' 글을 붙여넣으면 사람별로 정리되고, 각 제목을 기도 중, 기도 응답, 제목 변경, 기도 끝으로 기록하며, 한 해의 기도제목과 응답을 리포트로 봅니다. 짙은 와인색 머리띠와 아래쪽 탭이 있는 휴대폰 화면 형태입니다. 기도 일지, 중보기도 목록, prayer list 앱과 비슷합니다.">
+<meta name="claude:search" content="가정교회 목장 식구들의 주간 기도제목을 모아 두는 모바일 기도노트입니다. 카톡에 올린 '이름: 기도제목' 글을 붙여넣으면 사람별로 정리되고, 각 제목을 기도 중, 기도 응답, 제목 변경, 기도 끝으로 기록하며, 한 해의 기도제목과 응답을 리포트로 봅니다. 짙은 와인색 머리띠, 굵고 진한 고딕 글씨, 아래쪽 탭이 있는 휴대폰 화면 형태입니다. 기도 일지, 중보기도 목록, prayer list 앱과 비슷합니다.">
 <meta name="theme-color" content="#5a1e33">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -14,23 +14,23 @@
 <link rel="manifest" href="manifest.webmanifest">
 <script src="config.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#140e12);--ink:light-dark(#1f1418,#f3ecef);--mute:light-dark(#6d5a62,#b4a3ab);
---wine:#5a1e33;--card:light-dark(#faf5f7,#211820);--line:light-dark(#eadde3,#3a2a33);--field:light-dark(#fff,#1b1319);
+--bg:light-dark(#ffffff,#140e12);--ink:light-dark(#140c10,#faf5f7);--mute:light-dark(#4a3840,#d4c6cc);
+--wine:#5a1e33;--card:light-dark(#faf5f7,#211820);--line:light-dark(#d9c7cf,#4a3842);--field:light-dark(#fff,#1b1319);
 --pray:light-dark(#7a2f49,#e08aa6);--ans:light-dark(#1f7fb3,#7cc4e8);--chg:light-dark(#a8640c,#f0b35a);--end:light-dark(#6b6b6b,#a8a8a8);
 --ansb:light-dark(#e4f2fa,#14303e);--chgb:light-dark(#fbf0de,#3a2a12);--endb:light-dark(#efefef,#2a2a2a);--prayb:light-dark(#f6e4ea,#3a1c27)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans KR",-apple-system,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.6 "Noto Sans KR",-apple-system,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 .col{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 header{background:var(--wine);color:#fbeef2;padding-top:max(16px,env(safe-area-inset-top))}
 header .col{display:flex;align-items:flex-end;gap:12px;padding-bottom:16px}
 header .t{flex:1}
-h1{font:700 clamp(28px,7vw,36px)/1.1 "Gowun Batang",serif;margin:4px 0 6px}
-header small{color:#f0cbd7;font-size:14px}
+h1{font:800 clamp(28px,7vw,36px)/1.1 "Noto Sans KR",sans-serif;margin:4px 0 6px}
+header small{color:#fbe3eb;font-size:15px;font-weight:700}
 header svg{width:58px;height:72px;flex:none}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--field);padding:0 14px;-webkit-tap-highlight-color:transparent}
@@ -41,61 +41,61 @@ textarea{resize:vertical}
 main{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
 .tools{display:flex;gap:8px;align-items:center;padding:14px 0 6px;flex-wrap:wrap}
 .tools select{flex:1 1 160px;width:auto;font-weight:700}
-.sum{font-size:14px;color:var(--mute);margin:4px 0 12px}
+.sum{font-size:15px;color:var(--mute);margin:4px 0 12px;font-weight:700}
 .person{border-bottom:1px solid var(--line);padding:14px 0}
-.person h2{font:700 20px/1.3 "Gowun Batang",serif;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
-.person h2 span{font:400 13px "Noto Sans KR",sans-serif;color:var(--mute)}
+.person h2{font:700 20px/1.3 "Noto Sans KR",sans-serif;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.person h2 span{font:700 14px "Noto Sans KR",sans-serif;color:var(--mute)}
 .it{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;padding:8px 0;align-items:start}
 .chk{width:30px;height:30px;min-height:30px;border-radius:50%;padding:0;margin-top:1px;display:grid;place-items:center;border:2px solid var(--line);background:transparent}
 .chk[aria-pressed=true]{background:var(--pray);border-color:var(--pray);color:var(--bg)}
 .chk svg{width:16px;height:16px}
 .it p{margin:0;overflow-wrap:anywhere}
-.it.s-answered p.tx,.it.s-ended p.tx,.it.s-changed p.tx{color:var(--mute)}
+.it p.tx{font-weight:500}.it.s-answered p.tx,.it.s-ended p.tx,.it.s-changed p.tx{color:var(--mute)}
 .it.s-ended p.tx{text-decoration:line-through;text-decoration-color:var(--line)}
-.pill{grid-column:2;justify-self:start;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:0 10px;border-radius:99px;border:0;font-size:13px;font-weight:500}
+.pill{grid-column:2;justify-self:start;display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border-radius:99px;border:0;font-size:14px;font-weight:700}
 .pill.praying{background:var(--prayb);color:var(--pray)}.pill.answered{background:var(--ansb);color:var(--ans)}
 .pill.changed{background:var(--chgb);color:var(--chg)}.pill.ended{background:var(--endb);color:var(--end)}
-.pnote{grid-column:2;font-size:14px;color:var(--ink);background:var(--card);border-radius:10px;padding:8px 10px;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.pnote{grid-column:2;font-size:15px;color:var(--ink);background:var(--card);border-radius:10px;padding:8px 10px;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
 details.old{margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:4px 14px}
 details.old summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:500}
 .empty{text-align:center;padding:40px 8px;color:var(--mute)}
-.empty h2{font:700 22px/1.3 "Gowun Batang",serif;color:var(--ink);margin:0 0 8px}
+.empty h2{font:700 22px/1.3 "Noto Sans KR",sans-serif;color:var(--ink);margin:0 0 8px}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
 nav .col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding-top:6px;padding-bottom:6px}
-nav a{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:52px;justify-content:center;text-decoration:none;color:var(--mute);font-size:12px;border-radius:12px}
+nav a{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:54px;justify-content:center;text-decoration:none;color:var(--mute);font-size:13px;font-weight:700;border-radius:12px}
 nav a svg{width:24px;height:24px}
-nav a[aria-current=page]{color:var(--pray);font-weight:700}
+nav a[aria-current=page]{color:var(--pray);font-weight:800}
 nav a.add{color:var(--bg);background:light-dark(#5a1e33,#e08aa6)}
 .search{margin:14px 0 6px}
 .who{border-bottom:1px solid var(--line)}
 .who summary{display:flex;justify-content:space-between;align-items:center;min-height:56px;cursor:pointer;list-style:none;gap:8px}
 .who summary::-webkit-details-marker{display:none}
-.who summary b{font:700 19px "Gowun Batang",serif}
-.who summary span{font-size:13px;color:var(--mute)}
-.wk{font-size:13px;color:var(--mute);margin:10px 0 0;font-weight:500}
+.who summary b{font:700 19px "Noto Sans KR",sans-serif}
+.who summary span{font-size:14px;color:var(--mute);font-weight:700}
+.wk{font-size:14px;color:var(--mute);margin:10px 0 0;font-weight:700}
 .big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
 .big div{background:var(--card);border-radius:14px;padding:12px 14px}
-.big b{display:block;font:700 34px/1.1 "Gowun Batang",serif}
-.big span{font-size:13px;color:var(--mute)}
+.big b{display:block;font:700 34px/1.1 "Noto Sans KR",sans-serif}
+.big span{font-size:14px;color:var(--mute);font-weight:700}
 .big .a b{color:var(--ans)}
-h3{font:700 19px/1.3 "Gowun Batang",serif;margin:26px 0 10px}
+h3{font:700 19px/1.3 "Noto Sans KR",sans-serif;margin:26px 0 10px}
 .stack{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--line)}
 .stack i{display:block;height:100%}
-.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;margin-top:8px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:8px;font-weight:700}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
 .prow{display:grid;grid-template-columns:4.5em minmax(0,1fr) auto;gap:10px;align-items:center;padding:6px 0;font-size:15px}
 .prow .bar{height:12px;border-radius:6px;background:var(--prayb);overflow:hidden;display:flex}
 .prow .bar i{background:var(--ans);display:block}
-.prow em{font-style:normal;font-size:13px;color:var(--mute);white-space:nowrap}
+.prow em{font-style:normal;font-size:14px;color:var(--mute);white-space:nowrap;font-weight:700}
 .alog{border-left:3px solid var(--ans);padding:2px 0 2px 12px;margin:0 0 14px}
-.alog small{color:var(--mute);font-size:13px}
+.alog small{color:var(--mute);font-size:14px;font-weight:700}
 .alog p{margin:2px 0;overflow-wrap:anywhere}
 dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:640px;max-height:92vh;border-radius:20px 20px 0 0;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(20,8,14,.55)}
 dialog form{padding:20px max(16px,env(safe-area-inset-left)) calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px}
-dialog h2{font:700 22px/1.2 "Gowun Batang",serif;margin:0}
-label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
+dialog h2{font:700 22px/1.2 "Noto Sans KR",sans-serif;margin:0}
+label{display:grid;gap:4px;font-size:15px;color:var(--mute);font-weight:700}
 .seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .seg button[aria-pressed=true].praying{background:var(--prayb);border-color:var(--pray);color:var(--pray);font-weight:700}
 .seg button[aria-pressed=true].answered{background:var(--ansb);border-color:var(--ans);color:var(--ans);font-weight:700}
@@ -106,15 +106,15 @@ label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
 .prev{background:var(--card);border-radius:12px;padding:10px 12px;font-size:14px;max-height:34vh;overflow:auto}
 .prev b{display:block;margin-top:6px}.prev b:first-child{margin-top:0}
 .prev ul{margin:2px 0 0;padding-left:18px}
-.hint{font-size:13px;color:var(--mute);margin:0}
+.hint{font-size:14px;color:var(--mute);margin:0}
 .ckl{display:flex;gap:8px;align-items:center;font-size:15px;color:var(--ink)}
 .ckl input{width:22px;height:22px;min-height:0}
-.hist{font-size:13px;color:var(--mute);margin:0;padding-left:16px}
+.hist{font-size:14px;color:var(--mute);margin:0;padding-left:16px}
 #toast{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 10px 8px 16px;border-radius:12px;display:none;gap:10px;align-items:center;z-index:20;width:max-content;max-width:calc(100% - 32px);font-size:15px}
 #toast button{min-height:36px;background:transparent;color:inherit;border-color:currentColor}
 #gate{display:none;padding:40px 0}
 #gate form{display:grid;gap:12px;max-width:360px;margin:0 auto}
-#src{font-size:13px;color:var(--mute);margin:28px 0 0}
+#src{font-size:14px;color:var(--mute);margin:28px 0 0}
 </style>
 </head>
 <body>
@@ -129,7 +129,7 @@ label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
  <div class="col">
   <section id="gate">
    <form id="gf">
-    <h2 style="font:700 22px 'Gowun Batang',serif;margin:0">목장 암호를 입력해 주세요</h2>
+    <h2 style="font:700 22px 'Noto Sans KR',sans-serif;margin:0">목장 암호를 입력해 주세요</h2>
     <p class="hint">목장 식구만 볼 수 있도록 암호로 잠겨 있어요. 한 번 입력하면 이 휴대폰에 기억돼요.</p>
     <input id="gp" type="password" autocomplete="current-password" aria-label="목장 암호">
     <p class="hint" id="gerr"></p>
@@ -148,7 +148,7 @@ label{display:grid;gap:4px;font-size:14px;color:var(--mute)}
   <a href="#week" data-v="week"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v15H4zM4 10h16M9 3v4M15 3v4"/></svg>이번 모임</a>
   <a href="#people" data-v="people"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-4 3.3-6 6.5-6s6 2 6.5 6M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .7 3.3 2.7 3.5 6"/></svg>사람별</a>
   <a href="#report" data-v="report"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>리포트</a>
-  <a href="#week" class="add" id="addBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>기도제목 올리기</a>
+  <a href="#week" class="add" id="addBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg>올리기</a>
  </div>
 </nav>
 
