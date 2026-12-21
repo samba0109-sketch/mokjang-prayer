@@ -24,12 +24,12 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;height:100%}
-body{background:var(--bg);color:var(--ink);font:500 17px/1.6 "Noto Sans KR",-apple-system,system-ui,sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:500 17px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;overflow-x:clip;-webkit-text-size-adjust:100%}
 .col{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
 header{background:var(--wine);color:#fbeef2;padding-top:max(16px,env(safe-area-inset-top))}
 header .col{display:flex;align-items:flex-end;gap:12px;padding-bottom:16px}
 header .t{flex:1}
-h1{font:800 clamp(28px,7vw,36px)/1.1 "Noto Sans KR",sans-serif;margin:4px 0 6px}
+h1{font:800 clamp(28px,7vw,36px)/1.1 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;margin:4px 0 6px}
 header small{color:#fbe3eb;font-size:15px;font-weight:700}
 header svg{width:58px;height:72px;flex:none}
 button,input,select,textarea{font:inherit;color:inherit}
@@ -43,8 +43,8 @@ main{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
 .tools select{flex:1 1 160px;width:auto;font-weight:700}
 .sum{font-size:15px;color:var(--mute);margin:4px 0 12px;font-weight:700}
 .person{border-bottom:1px solid var(--line);padding:14px 0}
-.person h2{font:700 20px/1.3 "Noto Sans KR",sans-serif;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
-.person h2 span{font:700 14px "Noto Sans KR",sans-serif;color:var(--mute)}
+.person h2{font:700 20px/1.3 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;margin:0 0 6px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.person h2 span{font:700 14px -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--mute)}
 .it{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;padding:8px 0;align-items:start}
 .chk{width:30px;height:30px;min-height:30px;border-radius:50%;padding:0;margin-top:1px;display:grid;place-items:center;border:2px solid var(--line);background:transparent}
 .chk[aria-pressed=true]{background:var(--pray);border-color:var(--pray);color:var(--bg)}
@@ -59,7 +59,7 @@ main{padding-bottom:calc(90px + env(safe-area-inset-bottom))}
 details.old{margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:4px 14px}
 details.old summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:500}
 .empty{text-align:center;padding:40px 8px;color:var(--mute)}
-.empty h2{font:700 22px/1.3 "Noto Sans KR",sans-serif;color:var(--ink);margin:0 0 8px}
+.empty h2{font:700 22px/1.3 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);margin:0 0 8px}
 nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:5}
 nav .col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding-top:6px;padding-bottom:6px}
 nav a{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:54px;justify-content:center;text-decoration:none;color:var(--mute);font-size:13px;font-weight:700;border-radius:12px}
@@ -70,15 +70,15 @@ nav a.add{color:var(--bg);background:light-dark(#5a1e33,#e08aa6)}
 .who{border-bottom:1px solid var(--line)}
 .who summary{display:flex;justify-content:space-between;align-items:center;min-height:56px;cursor:pointer;list-style:none;gap:8px}
 .who summary::-webkit-details-marker{display:none}
-.who summary b{font:700 19px "Noto Sans KR",sans-serif}
+.who summary b{font:700 19px -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
 .who summary span{font-size:14px;color:var(--mute);font-weight:700}
 .wk{font-size:14px;color:var(--mute);margin:10px 0 0;font-weight:700}
 .big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
 .big div{background:var(--card);border-radius:14px;padding:12px 14px}
-.big b{display:block;font:700 34px/1.1 "Noto Sans KR",sans-serif}
+.big b{display:block;font:700 34px/1.1 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif}
 .big span{font-size:14px;color:var(--mute);font-weight:700}
 .big .a b{color:var(--ans)}
-h3{font:700 19px/1.3 "Noto Sans KR",sans-serif;margin:26px 0 10px}
+h3{font:700 19px/1.3 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;margin:26px 0 10px}
 .stack{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--line)}
 .stack i{display:block;height:100%}
 .legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px;margin-top:8px;font-weight:700}
@@ -94,7 +94,7 @@ h3{font:700 19px/1.3 "Noto Sans KR",sans-serif;margin:26px 0 10px}
 dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:640px;max-height:92vh;border-radius:20px 20px 0 0;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:rgba(20,8,14,.55)}
 dialog form{padding:20px max(16px,env(safe-area-inset-left)) calc(20px + env(safe-area-inset-bottom));display:grid;gap:12px}
-dialog h2{font:700 22px/1.2 "Noto Sans KR",sans-serif;margin:0}
+dialog h2{font:700 22px/1.2 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;margin:0}
 label{display:grid;gap:4px;font-size:15px;color:var(--mute);font-weight:700}
 .seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .seg button[aria-pressed=true].praying{background:var(--prayb);border-color:var(--pray);color:var(--pray);font-weight:700}
@@ -129,7 +129,7 @@ label{display:grid;gap:4px;font-size:15px;color:var(--mute);font-weight:700}
  <div class="col">
   <section id="gate">
    <form id="gf">
-    <h2 style="font:700 22px 'Noto Sans KR',sans-serif;margin:0">목장 암호를 입력해 주세요</h2>
+    <h2 style="font:700 22px -apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif;margin:0">목장 암호를 입력해 주세요</h2>
     <p class="hint">목장 식구만 볼 수 있도록 암호로 잠겨 있어요. 한 번 입력하면 이 휴대폰에 기억돼요.</p>
     <input id="gp" type="password" autocomplete="current-password" aria-label="목장 암호">
     <p class="hint" id="gerr"></p>
@@ -140,6 +140,7 @@ label{display:grid;gap:4px;font-size:15px;color:var(--mute);font-weight:700}
   <section id="v-people" hidden></section>
   <section id="v-report" hidden></section>
   <p id="src">불러오는 중…</p>
+  <p class="hint" style="margin:6px 0 0">버전 3 · 굵은 글씨</p>
  </div>
 </main>
 
